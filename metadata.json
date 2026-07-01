@@ -1,0 +1,6 @@
+{
+  "name": "Full-Stack Blog Platform",
+  "description": "A responsive full-stack blog application with secure authentication, multi-role dashboard (User, Editor, Editor in Chief, Admin), content management, comments, and public pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

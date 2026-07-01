@@ -1,0 +1,290 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #080807 !important;
+    color: #f1f5f9 !important;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #ffffff !important;
+  }
+}
+
+:root {
+  --golden-black: #080807;
+  --golden-card: #11110f;
+  --golden-border: #212019;
+  --galaxy-white: #f1f5f9;
+  --stardust-gray: #94a3b8;
+  --cosmic-green: #10b981;
+  --emerald-hover: #059669;
+  --aurora-gold: #d4af37;
+}
+
+/* Base structural backgrounds */
+body,
+#homepage-root,
+#blog-directory-root,
+#about-page-root,
+#contact-page-root,
+#auth-page-root,
+.bg-[#faf9f6],
+.bg-neutral-50,
+.bg-neutral-100/50 {
+  background-color: var(--golden-black) !important;
+  color: var(--galaxy-white) !important;
+}
+
+/* Card structures & elevated elements */
+.bg-white,
+header.bg-white,
+div.bg-white,
+section.bg-white,
+article.bg-white,
+nav.bg-white\/85,
+.bg-neutral-50\/20,
+.bg-neutral-100 {
+  background-color: var(--golden-card) !important;
+  border-color: var(--golden-border) !important;
+}
+
+/* Navbar specific translucent blur */
+nav {
+  background-color: rgba(17, 17, 15, 0.8) !important;
+  border-color: var(--golden-border) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+/* Sub-card overlays (e.g. search box) */
+.bg-\[\#faf9f6\],
+.bg-neutral-50 {
+  background-color: #171714 !important;
+  border-color: var(--golden-border) !important;
+}
+
+/* Text elements */
+p, span, li, blockquote, label, div {
+  color: inherit;
+}
+
+.text-neutral-950,
+.text-neutral-900,
+.text-neutral-800,
+.text-neutral-700,
+.text-neutral-600,
+.text-gray-900,
+.text-gray-800,
+.text-gray-700,
+.text-gray-600 {
+  color: var(--galaxy-white) !important;
+}
+
+.text-neutral-500,
+.text-neutral-400,
+.text-gray-500,
+.text-gray-400 {
+  color: var(--stardust-gray) !important;
+}
+
+/* Cosmic Green and Aurora Gold Accents */
+.text-emerald-700,
+.text-emerald-600,
+.text-green-700,
+.text-green-600,
+.text-emerald-500 {
+  color: var(--cosmic-green) !important;
+}
+
+.text-amber-700,
+.text-amber-600,
+.text-amber-500,
+.text-amber-400 {
+  color: var(--aurora-gold) !important;
+}
+
+/* Borders */
+.border,
+.border-t,
+.border-b,
+.border-r,
+.border-l,
+.border-neutral-100,
+.border-neutral-200,
+.border-neutral-250,
+.border-neutral-300,
+.border-neutral-800,
+.border-gray-100,
+.border-gray-200,
+.border-gray-300 {
+  border-color: var(--golden-border) !important;
+}
+
+/* Input Fields and Selectors */
+input, select, textarea {
+  background-color: #1a1a16 !important;
+  border-color: var(--golden-border) !important;
+  color: #ffffff !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--cosmic-green) !important;
+  box-shadow: 0 0 0 1px var(--cosmic-green) !important;
+}
+
+/* Buttons and High-contrast CTA Elements */
+.bg-neutral-950,
+.bg-neutral-900,
+button[type="submit"],
+.bg-emerald-600,
+.bg-emerald-500 {
+  background-color: var(--cosmic-green) !important;
+  color: #03140d !important;
+  font-weight: 700 !important;
+  border: none !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.bg-neutral-950:hover,
+.bg-neutral-900:hover,
+button[type="submit"]:hover,
+.bg-emerald-600:hover,
+.bg-emerald-500:hover {
+  background-color: var(--emerald-hover) !important;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.4) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Link hover styles */
+.hover\:text-neutral-950:hover,
+.hover\:text-neutral-900:hover {
+  color: #ffffff !important;
+}
+
+/* Icons container bg */
+.bg-neutral-100,
+.bg-neutral-200/50,
+.bg-neutral-50 {
+  background-color: #1a1a16 !important;
+}
+
+/* Tags and Pills */
+.bg-blue-50\/50, .bg-blue-100,
+.bg-emerald-50\/50, .bg-emerald-100,
+.bg-amber-50\/50, .bg-amber-100,
+.bg-[#faf9f6] {
+  background-color: #141a14 !important;
+  color: var(--cosmic-green) !important;
+  border-color: rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Gold Edition Tag highlight */
+.bg-neutral-950.text-white {
+  background-color: var(--aurora-gold) !important;
+  color: #171102 !important;
+}
+
+/* Logo C Symbol custom gold-green transition style */
+span.bg-neutral-900.text-white,
+span.bg-neutral-100.text-neutral-950 {
+  background: linear-gradient(135deg, var(--aurora-gold) 0%, var(--cosmic-green) 100%) !important;
+  color: #060c07 !important;
+}
+
+/* Custom scrollbar and subtle layout utilities */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080807;
+}
+::-webkit-scrollbar-thumb {
+  background: #212019;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cosmic-green);
+}
+
+/* Animations helper */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Markdown styling helper for single blog posts */
+.markdown-body h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.025em;
+  color: #ffffff !important;
+}
+
+.markdown-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #f1f5f9 !important;
+}
+
+.markdown-body p {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.7;
+  color: var(--stardust-gray) !important;
+}
+
+.markdown-body ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.markdown-body li {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+  color: var(--stardust-gray) !important;
+}
+
+.markdown-body code {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  background-color: #1a1a16 !important;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.25rem;
+  color: var(--aurora-gold) !important;
+}
+
+.markdown-body pre {
+  background-color: #0c0c0a !important;
+  color: #f8f8f2 !important;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--golden-border) !important;
+}
+
+.markdown-body pre code {
+  background-color: transparent !important;
+  padding: 0;
+  color: inherit !important;
+}
+
+
